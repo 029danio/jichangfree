@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "id": "jisou",
-      "title": "极搜 · 资源搜索",
+      "id": "soso",
+      "title": "SoSo · 资源搜索",
       "subtitle": "影视、动漫、小说，搜啥有啥",
-      "url": "http://t.me/jisou?start=a_1759844134",
+      "url": "https://t.me/soso?start=a_1496235010",
       "sort": 1,
       "enabled": true,
       "openIn": "external"
