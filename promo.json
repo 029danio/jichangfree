@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "id": "soso",
-      "title": "SoSo · 资源搜索",
+      "id": "kuai",
+      "title": "快搜 · 资源搜索",
       "subtitle": "影视、动漫、小说，搜啥有啥",
-      "url": "https://t.me/soso?start=a_1496235010",
+      "url": "https://t.me/kuai?start=a_R3AX81",
       "sort": 1,
       "enabled": true,
       "openIn": "external"
