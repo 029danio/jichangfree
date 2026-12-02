@@ -3,7 +3,7 @@
 
 ✈✈✈翻墙机场推荐 | 好用稳定机场节点 | 机场评测 | 秒杀VPN【2026年10月持续更新】：https://github.com/029danio/fly 
 
-😍😍😍 TG免费福利搜索：https://t.me/soso?start=a_1496235010 电报神器，搜啥有啥。［聊天框发送要搜的关键词，就可以了］
+😍😍😍 TG免费福利搜索：https://t.me/kuai?start=a_R3AX81 电报神器，搜啥有啥。［聊天框发送要搜的关键词，就可以了］
 vless://21117a67-21c2-4e2a-ba8f-bc49e23b0ae8@172.236.241.130:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs&sid=51ecfe9e&type=ws&host=itunes.apple.com&path=%2Fws&insecure=0#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(6)
 vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?&security=reality&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=c5548af15927b698&fp=edge&sni=node43.lmdscdn.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%AA%F0%9F%87%B8%20%E8%A5%BF%E7%8F%AD%E7%89%99%20%7C%20ESP
 vless://61e3954d-0d66-4b69-b6cd-9b4fc2352303@172.233.142.149:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY&sid=4206512a&type=ws&host=itunes.apple.com&path=%2Fws#%E7%BE%8E%E5%9B%BD%20%2854%29
