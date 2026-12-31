@@ -1,7 +1,7 @@
 # 免费公益节点（仅备用!）24小时更新
 ## ⚠ 提供日常免费备用节点！防失联节点！建议收藏本网页
 
-✈✈✈翻墙机场推荐 | 好用稳定机场节点 | 机场评测 | 秒杀VPN【2026年10月持续更新】：https://github.com/029danio/fly 
+✈✈✈翻墙机场推荐 | 好用稳定机场节点 | 机场评测 | 秒杀VPN【2027年1月持续更新】：https://github.com/029danio/fly 
 
 😍😍😍 TG免费福利搜索：https://t.me/kuai?start=a_R3AX81 电报神器，搜啥有啥。［聊天框发送要搜的关键词，就可以了］
 vless://9079c417-1540-4e4f-b405-e63aa4df7842@starling.antiviruses.cc:443?&security=reality&flow=xtls-rprx-vision&pbk=JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM&sid=5483a67ef2a63f1a&fp=firefox&sni=starling.antiviruses.cc&type=tcp&headerType=none&host=starling.antiviruses.cc&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU
